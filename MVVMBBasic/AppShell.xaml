@@ -26,6 +26,10 @@
         Title="מחשבון טמפרטורה"
         ContentTemplate="{DataTemplate views:TemperaturePage}"
         Route="TemperaturePage" />
+    <ShellContent
+        Title="מחשבון המרת מטבעות"
+        ContentTemplate="{DataTemplate views:CurrencyExchangePage}"
+        Route="CurrencyExchangePage" />
 
 
 </Shell>

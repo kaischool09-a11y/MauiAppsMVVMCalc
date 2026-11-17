@@ -30,11 +30,15 @@
             Command="{Binding NavigateToCalcAgeCommand}"
             WidthRequest="200" />
         <Button
-     Text="למחשבון טמפרטורה"
-     Command="{Binding NavigateToConvertCommand}"
-     WidthRequest="200" />
+         Text="Temperature Converter"
+         Command="{Binding NavigateToTemperatureCommand}" />
 
-      
+        <Button
+            Text="Currency Converter"
+          Command="{Binding NavigateToCurrencyCommand}" />
+        
+
+
 
     </VerticalStackLayout>
 

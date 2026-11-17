@@ -6,8 +6,9 @@ namespace ViewModels
     {
         public ICommand NavigateToMathCalcCommand { get; }
         public ICommand NavigateToCalcAgeCommand { get; }
-        public ICommand NavigateToConvertCommand { get; }
+        public ICommand NavigateToTemperatureCommand { get; }
 
+        public ICommand NavigateToCurrencyCommand { get; }
         public WelcomeViewModel()
         {
 
@@ -15,8 +16,9 @@ namespace ViewModels
 
             NavigateToCalcAgeCommand = new Command(async () => await Shell.Current.GoToAsync("//CalcAge"));
 
-            NavigateToConvertCommand = new Command(async () => await Shell.Current.GoToAsync("//TemperaturePage"));
+            NavigateToTemperatureCommand = new Command(async () => await Shell.Current.GoToAsync("//TemperaturePage"));
 
+            NavigateToCurrencyCommand = new Command(async () => await Shell.Current.GoToAsync("//CurrencyExchangePage"));
         }
     }
 }

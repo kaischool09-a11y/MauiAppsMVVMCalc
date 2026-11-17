@@ -4,7 +4,7 @@ using System.Windows.Input;
 
 namespace ViewModels
 {
-    public class CalculatorViewModel : INotifyPropertyChanged
+    public class CalculatorViewModel : BaseViewModel, INotifyPropertyChanged
     {
         private string _number1;
         private string _number2;
@@ -29,11 +29,10 @@ namespace ViewModels
         }
 
         public ICommand CalculateCommand { get; }
-        public ICommand GoHomeCommand { get; }
+
         public CalculatorViewModel()
         {
             CalculateCommand = new Command<string>(ExecuteCalculate);
-            GoHomeCommand = new Command(async () => await Shell.Current.GoToAsync("//WelcomePage"));
         }
 
         private void ExecuteCalculate(string operation)
